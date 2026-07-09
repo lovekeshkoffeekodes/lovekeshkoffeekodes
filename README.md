@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 I'm currently working as a **Python Backend Intern @ Koffeekodes**<br><br>🚀 I'm building scalable **REST APIs** with **Django REST Framework**<br><br>⚡ I'm developing **real-time applications** using **Django Channels** & **WebSockets**<br><br>🗄️ I work with **PostgreSQL**, **Redis**, and **Celery**<br><br>🧠 I'm currently learning **System Design** and exploring **AI/ML**<br><br>💬 Ask me about **Python, Django, DRF, REST APIs, WebSockets, and Backend Development**<br><br>
+💻  **Python Backend Intern @ Koffeekodes**<br><br>🚀 I'm building scalable **REST APIs** with **Django REST Framework**<br><br>⚡ I'm developing **real-time applications** using **Django Channels** & **WebSockets**<br><br>🗄️ I work with **PostgreSQL**, **Redis**, and **Celery**<br><br>🧠 I'm currently learning **System Design** and exploring **AI/ML**<br><br>💬 Ask me about **Python, Django, DRF, REST APIs, WebSockets, and Backend Development**<br><br>
 
 
 ## 🌐 Socials:
